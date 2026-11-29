@@ -1,0 +1,5 @@
+# Personal data, created automatically on first run
+todos.txt
+
+__pycache__/
+*.pyc
